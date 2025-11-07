@@ -1,0 +1,20 @@
+{
+  "companySlug": "consilimo",
+  "pageSize": 100,
+  "requestTimeoutSeconds": 30,
+  "defaultExportFrom": "2025-11-03T20:00:00.000Z",
+  "oauth": {
+    "tokenUrl": "https://consilimo.feed-pim.no/token-server/oauth/token",
+    "clientId": "dalema",
+    "clientSecret": "token"
+  },
+  "feed": {
+    "exportUrl": "https://consilimo.feed-pim.no/export/export",
+    "mediaUploadUrl": "https://consilimo.feed-pim.no/media/import/upload/url"
+  },
+  "files": {
+    "exportFromPath": "state/last_run.json",
+    "guidLogPath": "state/upload_guids.jsonl",
+    "summaryLogPath": "state/run_summary.jsonl"
+  }
+}
